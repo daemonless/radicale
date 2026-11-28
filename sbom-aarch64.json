@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-27T11:56:35Z",
+  "generated": "2026-11-28T22:12:13Z",
   "image": "radicale",
   "tags": {
     "pkg-aarch64": {
       "app_version": "3.8.1",
       "arch": "aarch64",
-      "generated": "2026-11-27T11:54:52Z",
+      "generated": "2026-11-28T22:10:35Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -639,9 +639,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "3.9.0",
+      "app_version": "3.9.1",
       "arch": "aarch64",
-      "generated": "2026-11-27T11:54:56Z",
+      "generated": "2026-11-28T22:10:39Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -888,7 +888,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -952,7 +952,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
           },
           {
             "licenses": [
@@ -966,7 +966,7 @@
               "MIT"
             ],
             "name": "py312-argon2-cffi-bindings",
-            "version": "26.1.0_1"
+            "version": "26.2.0"
           },
           {
             "licenses": [
@@ -1051,7 +1051,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-pycparser",
-            "version": "3.1"
+            "version": "3.12"
           },
           {
             "licenses": [
@@ -1072,14 +1072,14 @@
               "MIT"
             ],
             "name": "py312-pytz",
-            "version": "2026.5,1"
+            "version": "2026.6,1"
           },
           {
             "licenses": [
               "GPLv3+"
             ],
             "name": "py312-radicale",
-            "version": "3.9.0"
+            "version": "3.9.1"
           },
           {
             "licenses": [
@@ -1144,7 +1144,7 @@
           {
             "name": "argon2-cffi-bindings",
             "purl": "",
-            "version": "26.1.0"
+            "version": "26.2.0"
           },
           {
             "name": "bcrypt",
@@ -1209,7 +1209,7 @@
           {
             "name": "pycparser",
             "purl": "",
-            "version": "3.1"
+            "version": "3.12"
           },
           {
             "name": "pysocks",
@@ -1224,12 +1224,12 @@
           {
             "name": "pytz",
             "purl": "",
-            "version": "2026.5"
+            "version": "2026.6"
           },
           {
             "name": "radicale",
             "purl": "",
-            "version": "3.9.0"
+            "version": "3.9.1"
           },
           {
             "name": "requests",
