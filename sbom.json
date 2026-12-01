@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T10:08:17Z",
+  "generated": "2026-12-01T10:24:31Z",
   "image": "radicale",
   "tags": {
     "pkg-amd64": {
@@ -639,9 +639,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "3.9.2",
+      "app_version": "3.9.2_1",
       "arch": "amd64",
-      "generated": "2026-11-27T10:07:36Z",
+      "generated": "2026-12-01T10:23:36Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -713,7 +713,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -741,7 +741,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -783,14 +783,14 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p4"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -804,7 +804,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -825,7 +825,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p6"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -860,7 +860,7 @@
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -874,7 +874,7 @@
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p5"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -892,10 +892,17 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
               "MIT"
             ],
             "name": "expat",
-            "version": "2.11.0"
+            "version": "2.11.0_1"
           },
           {
             "licenses": [
@@ -903,7 +910,7 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
@@ -931,7 +938,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.1"
+            "version": "3.8.2"
           },
           {
             "licenses": [
@@ -952,7 +959,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -1034,17 +1048,17 @@
           },
           {
             "licenses": [
-              "BSD3CLAUSE"
+              "BSD-3-Clause"
             ],
             "name": "py312-pika",
-            "version": "1.4.4"
+            "version": "1.5.0"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "py312-pyasn1",
-            "version": "0.6.4"
+            "version": "0.6.4_1"
           },
           {
             "licenses": [
@@ -1079,14 +1093,14 @@
               "GPLv3+"
             ],
             "name": "py312-radicale",
-            "version": "3.9.2"
+            "version": "3.9.2_1"
           },
           {
             "licenses": [
               "APACHE20"
             ],
             "name": "py312-requests",
-            "version": "2.34.2"
+            "version": "2.34.2_1"
           },
           {
             "licenses": [
@@ -1100,7 +1114,7 @@
               "MIT"
             ],
             "name": "py312-urllib3",
-            "version": "2.8.0,1"
+            "version": "2.8.0_1,1"
           },
           {
             "licenses": [
@@ -1114,21 +1128,21 @@
               "MIT"
             ],
             "name": "py312-wheel",
-            "version": "0.48.0"
+            "version": "0.48.0_1"
           },
           {
             "licenses": [
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.16"
+            "version": "3.12.16_1"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           }
         ],
         "go": [],
@@ -1199,7 +1213,7 @@
           {
             "name": "pika",
             "purl": "",
-            "version": "1.4.4"
+            "version": "1.5.0"
           },
           {
             "name": "pyasn1",
@@ -1263,7 +1277,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 69,
+        "freebsd": 71,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -1271,7 +1285,7 @@
         "python": 24,
         "ruby": 0,
         "rust": 0,
-        "total": 93
+        "total": 95
       }
     }
   }
