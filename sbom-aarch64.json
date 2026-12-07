@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-07T00:56:10Z",
+  "generated": "2026-12-07T01:56:19Z",
   "image": "radicale",
   "tags": {
     "pkg-aarch64": {
       "app_version": "3.8.1_1",
       "arch": "aarch64",
-      "generated": "2026-12-07T00:54:17Z",
+      "generated": "2026-12-07T01:54:13Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -655,7 +655,7 @@
     "pkg-latest-aarch64": {
       "app_version": "3.9.2_1",
       "arch": "aarch64",
-      "generated": "2026-12-07T00:54:21Z",
+      "generated": "2026-12-07T01:54:17Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
