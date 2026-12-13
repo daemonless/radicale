@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T10:06:41Z",
+  "generated": "2026-12-13T23:07:15Z",
   "image": "radicale",
   "tags": {
     "pkg-amd64": {
@@ -653,9 +653,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "3.9.2_1",
+      "app_version": "3.9.3",
       "arch": "amd64",
-      "generated": "2026-12-01T10:23:36Z",
+      "generated": "2026-12-13T23:06:30Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -720,7 +720,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -839,7 +839,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -860,7 +860,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -902,7 +902,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -938,7 +938,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -966,7 +966,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -1001,14 +1001,14 @@
               "APACHE20"
             ],
             "name": "py312-bcrypt",
-            "version": "5.0.0_9"
+            "version": "5.1.0"
           },
           {
             "licenses": [
               "MPL20"
             ],
             "name": "py312-certifi",
-            "version": "2026.10.23"
+            "version": "2026.11.20"
           },
           {
             "licenses": [
@@ -1022,7 +1022,7 @@
               "MIT"
             ],
             "name": "py312-charset-normalizer",
-            "version": "3.5.2"
+            "version": "3.5.3"
           },
           {
             "licenses": [
@@ -1107,7 +1107,7 @@
               "GPLv3+"
             ],
             "name": "py312-radicale",
-            "version": "3.9.2_1"
+            "version": "3.9.3"
           },
           {
             "licenses": [
@@ -1177,12 +1177,12 @@
           {
             "name": "bcrypt",
             "purl": "",
-            "version": "5.0.0"
+            "version": "5.1.0"
           },
           {
             "name": "certifi",
             "purl": "",
-            "version": "2026.10.23"
+            "version": "2026.11.20"
           },
           {
             "name": "cffi",
@@ -1192,7 +1192,7 @@
           {
             "name": "charset-normalizer",
             "purl": "",
-            "version": "3.5.2"
+            "version": "3.5.3"
           },
           {
             "name": "defusedxml",
@@ -1257,7 +1257,7 @@
           {
             "name": "radicale",
             "purl": "",
-            "version": "3.9.2"
+            "version": "3.9.3"
           },
           {
             "name": "requests",
