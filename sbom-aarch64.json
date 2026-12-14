@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-07T01:56:19Z",
+  "generated": "2026-12-14T04:35:16Z",
   "image": "radicale",
   "tags": {
     "pkg-aarch64": {
       "app_version": "3.8.1_1",
       "arch": "aarch64",
-      "generated": "2026-12-07T01:54:13Z",
+      "generated": "2026-12-14T04:33:14Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -655,7 +655,7 @@
     "pkg-latest-aarch64": {
       "app_version": "3.9.2_1",
       "arch": "aarch64",
-      "generated": "2026-12-07T01:54:17Z",
+      "generated": "2026-12-14T04:33:19Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1008,7 +1008,7 @@
               "MPL20"
             ],
             "name": "py312-certifi",
-            "version": "2026.10.23"
+            "version": "2026.11.20"
           },
           {
             "licenses": [
@@ -1022,7 +1022,7 @@
               "MIT"
             ],
             "name": "py312-charset-normalizer",
-            "version": "3.5.2"
+            "version": "3.5.3"
           },
           {
             "licenses": [
@@ -1182,7 +1182,7 @@
           {
             "name": "certifi",
             "purl": "",
-            "version": "2026.10.23"
+            "version": "2026.11.20"
           },
           {
             "name": "cffi",
@@ -1192,7 +1192,7 @@
           {
             "name": "charset-normalizer",
             "purl": "",
-            "version": "3.5.2"
+            "version": "3.5.3"
           },
           {
             "name": "defusedxml",
