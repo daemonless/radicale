@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T13:05:52Z",
+  "generated": "2026-12-19T11:46:51Z",
   "image": "radicale",
   "tags": {
     "pkg-aarch64": {
       "app_version": "3.8.1_1",
       "arch": "aarch64",
-      "generated": "2026-12-17T13:03:12Z",
+      "generated": "2026-12-19T11:44:46Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -653,9 +653,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "3.9.2_1",
+      "app_version": "3.9.3",
       "arch": "aarch64",
-      "generated": "2026-12-17T13:03:16Z",
+      "generated": "2026-12-19T11:44:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -902,7 +902,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -1001,7 +1001,7 @@
               "APACHE20"
             ],
             "name": "py312-bcrypt",
-            "version": "5.0.0_9"
+            "version": "5.1.0"
           },
           {
             "licenses": [
@@ -1036,7 +1036,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-idna",
-            "version": "3.20"
+            "version": "3.21"
           },
           {
             "licenses": [
@@ -1051,7 +1051,7 @@
               "APACHE20"
             ],
             "name": "py312-packaging",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "licenses": [
@@ -1107,7 +1107,7 @@
               "GPLv3+"
             ],
             "name": "py312-radicale",
-            "version": "3.9.2_1"
+            "version": "3.9.3"
           },
           {
             "licenses": [
@@ -1177,7 +1177,7 @@
           {
             "name": "bcrypt",
             "purl": "",
-            "version": "5.0.0"
+            "version": "5.1.0"
           },
           {
             "name": "certifi",
@@ -1207,7 +1207,7 @@
           {
             "name": "idna",
             "purl": "",
-            "version": "3.20"
+            "version": "3.21"
           },
           {
             "name": "ldap3",
@@ -1217,7 +1217,7 @@
           {
             "name": "packaging",
             "purl": "",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "name": "passlib",
@@ -1257,7 +1257,7 @@
           {
             "name": "radicale",
             "purl": "",
-            "version": "3.9.2"
+            "version": "3.9.3"
           },
           {
             "name": "requests",
