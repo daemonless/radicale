@@ -4,7 +4,7 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION=15.1
+ARG BASE_VERSION=15
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION}
 
 ARG FREEBSD_ARCH=amd64
@@ -26,12 +26,13 @@ LABEL org.opencontainers.image.title="Radicale" \
       io.daemonless.pkg-name="${PKG_NAME}"
 
 # Install radicale
-RUN pkg update && \
+RUN pkg-slim enable && \
+    pkg update && \
     pkg install -y ${PACKAGES} && \
     mkdir -p /app && \
     pkg query '%v' ${PKG_NAME} > /app/version && \
     pkg clean -ay && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite
 
 # Copy root filesystem
 COPY root/ /
