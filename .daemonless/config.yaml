@@ -12,14 +12,14 @@ build:
       tag_desc: "**FreeBSD Quarterly**. Uses stable, tested packages."
       containerfile: Containerfile
       args:
-        BASE_VERSION: "15.1"
+        BASE_VERSION: "15"
     - tag: pkg-latest
       tag_desc: "**FreeBSD Latest**. Rolling package updates."
       aliases: ["latest"]
       containerfile: Containerfile
       default: true
       args:
-        BASE_VERSION: "15.1-latest"
+        BASE_VERSION: "15-latest"
 
 cit:
   mode: health
