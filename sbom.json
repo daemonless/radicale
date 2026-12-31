@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T00:49:47Z",
+  "generated": "2026-12-31T18:11:26Z",
   "image": "radicale",
   "tags": {
     "pkg-amd64": {
       "app_version": "3.8.1_1",
       "arch": "amd64",
-      "generated": "2026-12-27T00:47:27Z",
+      "generated": "2026-12-31T18:10:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -251,6 +251,13 @@
             "licenses": [
               "BSD2CLAUSE"
             ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
             "name": "dsu",
             "version": "0.1.1"
           },
@@ -323,7 +330,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -629,7 +636,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 70,
+        "freebsd": 71,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -637,13 +644,13 @@
         "python": 23,
         "ruby": 0,
         "rust": 0,
-        "total": 93
+        "total": 94
       }
     },
     "pkg-latest-amd64": {
       "app_version": "3.9.3",
       "arch": "amd64",
-      "generated": "2026-12-27T00:48:56Z",
+      "generated": "2026-12-31T18:08:45Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -889,6 +896,13 @@
             "licenses": [
               "BSD2CLAUSE"
             ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
             "name": "dsu",
             "version": "0.1.1"
           },
@@ -961,7 +975,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -1109,7 +1123,7 @@
               "MIT"
             ],
             "name": "py312-urllib3",
-            "version": "2.8.0_1,1"
+            "version": "2.8.1,1"
           },
           {
             "licenses": [
@@ -1248,7 +1262,7 @@
           {
             "name": "urllib3",
             "purl": "",
-            "version": "2.8.0"
+            "version": "2.8.1"
           },
           {
             "name": "vobject",
@@ -1267,7 +1281,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 70,
+        "freebsd": 71,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -1275,7 +1289,7 @@
         "python": 23,
         "ruby": 0,
         "rust": 0,
-        "total": 93
+        "total": 94
       }
     }
   }
