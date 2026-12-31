@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T01:37:12Z",
+  "generated": "2026-12-31T18:16:26Z",
   "image": "radicale",
   "tags": {
     "pkg-aarch64": {
       "app_version": "3.8.1_1",
       "arch": "aarch64",
-      "generated": "2026-12-27T01:35:22Z",
+      "generated": "2026-12-31T18:14:30Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -251,6 +251,13 @@
             "licenses": [
               "BSD2CLAUSE"
             ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
             "name": "dsu",
             "version": "0.1.1"
           },
@@ -323,7 +330,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -629,7 +636,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 70,
+        "freebsd": 71,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -637,13 +644,13 @@
         "python": 23,
         "ruby": 0,
         "rust": 0,
-        "total": 93
+        "total": 94
       }
     },
     "pkg-latest-aarch64": {
       "app_version": "3.9.3",
       "arch": "aarch64",
-      "generated": "2026-12-27T01:35:27Z",
+      "generated": "2026-12-31T18:14:34Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -889,6 +896,13 @@
             "licenses": [
               "BSD2CLAUSE"
             ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
             "name": "dsu",
             "version": "0.1.1"
           },
@@ -954,14 +968,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -1046,7 +1060,7 @@
               "BSD-3-Clause"
             ],
             "name": "py312-pika",
-            "version": "1.5.1"
+            "version": "1.5.2"
           },
           {
             "licenses": [
@@ -1203,7 +1217,7 @@
           {
             "name": "pika",
             "purl": "",
-            "version": "1.5.1"
+            "version": "1.5.2"
           },
           {
             "name": "pyasn1",
@@ -1267,7 +1281,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 70,
+        "freebsd": 71,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -1275,7 +1289,7 @@
         "python": 23,
         "ruby": 0,
         "rust": 0,
-        "total": 93
+        "total": 94
       }
     }
   }
