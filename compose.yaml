@@ -3,7 +3,7 @@ name: radicale
 x-daemonless:
   title: "Radicale"
   icon: ":material-calendar-sync:"
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "Radicale is a lightweight CalDAV (calendar, todo-lists) and CardDAV (contacts) server."
   upstream_url: "https://github.com/Kozea/Radicale"
   web_url: "https://radicale.org/"
